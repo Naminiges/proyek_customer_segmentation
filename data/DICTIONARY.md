@@ -1,0 +1,30 @@
+Dataset ini menyediakan berbagai informasi terkait kredit dari setiap individu selama satu tahun yang dimuat dalam 27 feature atau kolom seperti berikut. 
+
+- ID: kolom ini merupakan indeks dari dataset yang akan kita gunakan.
+- Customer_ID: kolom ini berisi customer ID yang bersifat unik.
+- Month: kolom ini merepresentasikan bulan dalam satu tahun.
+- Name: kolom ini berisi nama dari pelanggan tersebut.
+- Age: kolom ini memuat informasi terkait umur dari seorang pelanggan.
+- SSN: kolom ini berisi informasi terkait SSN (mirip seperti NIK) dari seorang pelanggan.
+- Occupation: kolom ini berisi informasi pekerjaan dari seorang pelanggan.
+- Annual_Income: kolom ini berisi informasi terkait total pendapatan dari seorang pelanggan per tahun.
+- Monthly_Inhand_Salary: kolom ini berisi informasi terkait gaji pokok perbulan dari seorang pelanggan. 
+- Num_Bank_Accounts: kolom ini menunjukkan jumlah rekening bank yang dimiliki seorang pelanggan.
+- Num_Credit_Card: kolom ini menunjukkan jumlah kartu kredit yang dimiliki seorang pelanggan.
+- Interest_Rate: kolom ini menunjukkan jumlah bunga kartu kredit yang dikenakan kepada seorang pelanggan.
+- Num_of_Loan: kolom ini berisi informasi terkait jumlah pinjaman dari seorang pelanggan.
+- Type_of_Loan: kolom ini berisi informasi terkait jenis pinjaman yang dimiliki seorang pelanggan (Not Specified, Personal Loan, Student Loan, dll.
+- Delay_from_due_date: kolom ini menunjukkan jumlah rata-rata hari keterlambatan dari tanggal jatuh tempo.
+- Num_of_Delayed_Payment: kolom ini menunjukkan jumlah rata-rata pembayaran yang tertunda.
+- Changed_Credit_Limit: kolom ini memuat informasi terkait persentase perubahan limit kartu kredit.
+- Num_Credit_Inquiries: kolom ini memuat informasi terkait jumlah pengajuan atau permintaan kartu kredit oleh seorang pelanggan.
+- Credit_Mix: kolom ini memuat informasi terkait klasifikasi campuran kredit (Standard, Standard, Good, dan Bad).
+- Outstanding_Debt: kolom ini menunjukkan jumlah total sisa utang yang harus dibayar oleh seorang pelanggan.
+- Credit_Utilization_Ratio: kolom ini menunjukkan rasio penggunaan kartu kredit oleh seorang pelanggan.
+- Credit_History_Age: kolom ini menunjukkan usia riwayat kredit dari seorang pelanggan.
+- Payment_of_Min_Amount: kolom ini menunjukkan apakah seorang pelanggan hanya melakukan pembayaran dengan jumlah minimum (Yes, No, NM). 
+- Total_EMI_per_month: kolom ini memuat informasi terkait  jumlah EMI (Equated Monthly Installment) yang harus dibayar seorang pelanggan.
+- Amount_invested_monthly: kolom ini menunjukkan jumlah investasi oleh seorang pelanggan tiap bulannya. 
+- Payment_Behaviour: kolom ini menggambarkan pola pembayaran dari seorang pelanggan (Low_spent_Small_value_payments, High_spent_Small_value_payments, dll..
+- Monthly_Balance: kolom ini menunjukkan jumlah saldo bulanan yang dimiliki seorang pelanggan.
+- Credit_Score: kolom ini menunjukkan kategori credit score yang dimiliki seorang pelanggan (Poor, Standard, dan Good).
